@@ -14,6 +14,7 @@ __pycache__/
 results.tsv
 run.log
 /weights
+/autoresearch
 
 
 
